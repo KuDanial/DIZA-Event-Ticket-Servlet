@@ -1,5 +1,5 @@
 # 🎫 DIZA Event Ticket (DIZAET)
-![Landing Page](./images/screenshot.png)
+![Landing Page](./DIZA-Ticketing/src/main/webapp/images/screenshot.png)
 > **Your one-stop platform for all event ticketing needs.**
 
 DIZA Event Ticket is a web-based application designed to streamline the process of managing and attending events. It provides a seamless interface for **Attendees** to book tickets and **Organizers** to manage their events, all within a secure and user-friendly environment.
@@ -487,5 +487,6 @@ For issues and questions:
 
 **Last Updated**: January 20, 2026
 **Status**: Production Ready
+
 
 
