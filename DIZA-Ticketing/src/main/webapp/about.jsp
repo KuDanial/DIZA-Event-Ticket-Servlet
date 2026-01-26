@@ -87,7 +87,7 @@
         <div class="mission-container">
             <h2 style="margin-bottom: 20px;">Our Mission</h2>
             <p style="line-height: 1.8; color: #555; font-size: 1.1rem;">
-                <b>DIZA Event Ticket (DIZAET)</b> is a web-based platform developed to streamline the event ticketing process for university students and organizers. Born from a collaboration between <b>UiTM</b> and <b>Grab</b>, our goal is to eliminate long queues and manual booking hassles.
+                <b>DIZA Event Ticket (DIZAET)</b> is a web-based platform developed to streamline the event ticketing process for university students and organizers. Born from a collaboration with <b>UiTM</b>, our goal is to eliminate long queues and manual booking hassles.
                 <br><br>
                 Whether you are an organizer looking to manage attendees efficiently or a student wanting to catch the next big campus concert, DIZAET provides a secure, fast, and user-friendly solution.
             </p>
