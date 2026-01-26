@@ -134,7 +134,7 @@
                 <div class="team-card">
                     <img src="images/member4profile.png" alt="Member" class="member-img">
                     <h3 class="member-name">Amier Zhafran</h3>
-                    <p class="member-role">Database Designer</p>
+                    <p class="member-role">Quality Assurance (QA) Tester</p>
                     <div class="social-links">
                         <a href="https://github.com/amierzhafran"><i class="fab fa-github"></i></a>
                         <a href="#"><i class="fab fa-linkedin"></i></a>
