@@ -9,7 +9,7 @@ DIZA Event Ticket is a web-based application designed to streamline the process 
 ## 🚀 Setup and Installation
 
 ### 📋 Prerequisites
-- Apache NetBeans IDE 25
+- Apache NetBeans IDE 27 or latest
 - Java Development Kit (JDK) 25 or higher
 - Maven 3.6+
 - MySQL/MariaDB Workbench 8.0+
@@ -488,6 +488,7 @@ For issues and questions:
 
 **Last Updated**: January 20, 2026
 **Status**: Production Ready
+
 
 
 
