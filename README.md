@@ -1,11 +1,18 @@
-# 🎫 DIZA Event Ticket (DIZAET)
-![Landing Page](./DIZA-Ticketing/src/main/webapp/images/screenshot.png)
-> **Your one-stop platform for all event ticketing needs.**
+# 🎫 DIZA Event Ticket - SERVLET Ticketing & Management Portal
+
+<p align="center">
+<img src="./DIZA-Ticketing/src/main/webapp/images/DIZAET_Logo.png" alt="DIZAET Logo" width="500">
+</p>
+<p align="center">Your one-stop platform for all event ticketing needs.</p>
 
 DIZA Event Ticket is a web-based application designed to streamline the process of managing and attending events. It provides a seamless interface for **Attendees** to book tickets and **Organizers** to manage their events, all within a secure and user-friendly environment.
 
 ![Project Status](https://img.shields.io/badge/Status-Completed-green)
 ![Tech Stack](https://img.shields.io/badge/Stack-Java%20EE%20%7C%20MySQL%20%7C%20HTML5-blue)
+
+---
+![Landing Page](./DIZA-Ticketing/src/main/webapp/images/screenshot.png)
+
 ## 🚀 Setup and Installation
 
 ### 📋 Prerequisites
